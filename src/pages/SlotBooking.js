@@ -1,8 +1,8 @@
 import "../style.css";
 import { useEffect, useState } from "react";
 import { io } from "socket.io-client";
+import { API_URL } from "../config";
 
-const API_URL = "http://localhost:5000";
 const socket = io(API_URL, {
   transports: ["websocket"]
 });

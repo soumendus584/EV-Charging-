@@ -1,6 +1,5 @@
 import React, { useState } from "react";
-
-const API_URL = "http://localhost:5000";
+import { API_URL } from "./config";
 
 function BookingForm() {
   const [data, setData] = useState({
